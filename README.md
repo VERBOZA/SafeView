@@ -78,5 +78,9 @@ Needs Python 3.12.
     pip install -r requirements.txt
     python safeview.py
 
+    
+## Author
+Created by VERBOZA
+
 ## License
-AGPL-3.0
+© 2026 VERBOZA. Released under the AGPL-3.0 license.

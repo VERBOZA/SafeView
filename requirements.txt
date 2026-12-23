@@ -1,0 +1,6 @@
+nudenet
+mss
+PyQt6
+pycaw
+torch
+open_clip_torch

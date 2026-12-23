@@ -77,7 +77,15 @@ Needs Python 3.12.
     venv\Scripts\activate
     pip install -r requirements.txt
     python safeview.py
+    
+## Feedback welcome
+SafeView is a new project and I'd love to hear from you.
 
+- Did it miss a scene or blur a normal one?
+- Was any step hard to follow?
+- What would you like it to do?
+
+Share your thoughts on the [Issues page](../../issues). You need a free GitHub account. Please describe scenes in words and don't post adult images or screenshots.
     
 ## Author
 Created by VERBOZA
